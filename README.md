@@ -25,4 +25,8 @@ I, William, will contribute to the project by building out the data persistance 
 
 ### Mateja Markovic (991 750 378)
 
-Mateja, will the adding and removing pins edit pins
+Mateja, will the adding and removing pins and edit pins
+
+### Farbod Bastami (991 )
+
+Farbod, will Calculating the distance and angle of pins
