@@ -19,3 +19,6 @@ For this project, we would like to build an app that allows users to plan out th
 ### William Galvin (991 719 656)
 
 I, William, will contribute to the project by building out the data persistance and the watchOS support.
+
+### Youstina Botros (991 716 321)
+- view pins and directing user to location
