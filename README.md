@@ -22,3 +22,7 @@ I, William, will contribute to the project by building out the data persistance 
 
 ### Youstina Botros (991 716 321)
 - view pins and directing user to location
+
+### Mateja Markovic (991 750 378)
+
+Mateja, will the adding and removing pins edit pins
