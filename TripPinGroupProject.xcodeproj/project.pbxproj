@@ -6,7 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B713E8822EECDA720045C8BE /* TripPinModel.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = B713E8802EECDA720045C8BE /* TripPinModel.xcdatamodeld */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		B713E8812EECDA720045C8BE /* TripPinModel.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = TripPinModel.xcdatamodel; sourceTree = "<group>"; };
 		B74832E72EEBF99800AFA650 /* TripPinGroupProject.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TripPinGroupProject.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -32,6 +37,7 @@
 		B74832DE2EEBF99800AFA650 = {
 			isa = PBXGroup;
 			children = (
+				B713E8802EECDA720045C8BE /* TripPinModel.xcdatamodeld */,
 				B74832E92EEBF99800AFA650 /* TripPinGroupProject */,
 				B74832E82EEBF99800AFA650 /* Products */,
 			);
@@ -119,6 +125,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B713E8822EECDA720045C8BE /* TripPinModel.xcdatamodeld in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -324,6 +331,19 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		B713E8802EECDA720045C8BE /* TripPinModel.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				B713E8812EECDA720045C8BE /* TripPinModel.xcdatamodel */,
+			);
+			currentVersion = B713E8812EECDA720045C8BE /* TripPinModel.xcdatamodel */;
+			path = TripPinModel.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = B74832DF2EEBF99800AFA650 /* Project object */;
 }
