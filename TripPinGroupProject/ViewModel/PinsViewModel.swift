@@ -13,7 +13,7 @@ final class PinsViewModel: ObservableObject {
     @Published private(set) var pins: [TripPin] = []
     @Published var selectedCategory: PinCategory = .food
     @Published var selectedPinID: UUID?
-    @Published var sortOption: PinSortOption = .newest
+    @Published var sortOption: SortOption = .dateNewest
 
     let store: PinStore
     let locationManager: LocationManager
@@ -26,12 +26,14 @@ final class PinsViewModel: ObservableObject {
     var filteredPins: [TripPin] {
         let byCategory = pins.filter { $0.category == selectedCategory }
         switch sortOption {
-        case .newest:
+        case .dateNewest:
             return byCategory.sorted { $0.createdAt > $1.createdAt }
-        case .oldest:
+        case .dateOldest:
             return byCategory.sorted { $0.createdAt < $1.createdAt }
         case .titleAZ:
             return byCategory.sorted { $0.title.localizedCaseInsensitiveCompare($1.title) == .orderedAscending }
+        case .titleZA:
+            return byCategory.sorted { $0.title.localizedCaseInsensitiveCompare($1.title) == .orderedDescending }
         }
     }
 

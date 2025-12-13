@@ -5,12 +5,11 @@
 //   - Mateja Markovic (991750378)
 //   - Farbod Bastami (991733567)
 
-import Foundation
-
-enum PinSortOption: String, CaseIterable, Identifiable, Codable {
-    case newest
-    case oldest
-    case titleAZ
-
+enum SortOption: String, CaseIterable, Identifiable,  Codable {
+    case dateNewest = "Newest"
+    case dateOldest = "Oldest"
+    case titleAZ = "A-Z"
+    case titleZA = "Z-A"
+    
     var id: String { rawValue }
 }
