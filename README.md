@@ -30,7 +30,12 @@ These are my contributions:
 
 ### Mateja Markovic (991 750 378)
 
-Mateja, will the adding and removing pins and edit pins
+Mateja, will be adding and removing pins and edit pins
+contributions:
+- created the datacore and implemented its attributes
+- created the pin edit views
+- connected the pins with pinsViewModel
+- helped with map config
 
 ### Farbod Bastami (991 733 567)
 
