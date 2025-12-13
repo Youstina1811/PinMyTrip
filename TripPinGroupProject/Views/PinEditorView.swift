@@ -13,6 +13,7 @@ struct PinEditorView: View {
 
     @State private var pin: TripPin
     @State private var addressSelected = false
+    @State private var selectedAddressName = ""
     @StateObject private var searchVM = AddressSearchViewModel()
 
     let onSave: (TripPin) -> Void
@@ -80,10 +81,20 @@ struct PinEditorView: View {
     private var addressSearchSection: some View {
         Section {
             TextField("Search address", text: Binding(
-                get: { searchVM.query },
-                set: { searchVM.updateQuery($0); addressSelected = false }
+                get: {
+                    addressSelected ? selectedAddressName : searchVM.query
+                },
+                set: { newValue in
+                    if addressSelected {
+                        addressSelected = false
+                        selectedAddressName = ""
+                    }
+                    
+                    searchVM.updateQuery(newValue)
+                }
             ))
             .textInputAutocapitalization(.words)
+            .foregroundStyle(addressSelected ? .blue : .primary)
 
             if searchVM.isSearching {
                 Text("Searching...")
@@ -98,8 +109,11 @@ struct PinEditorView: View {
                                 pin.latitude = coord.latitude
                                 pin.longitude = coord.longitude
                                 pin.updatedAt = Date()
+                                
+                                selectedAddressName = suggestion.title
                                 addressSelected = true
                                 searchVM.clearSuggestions()
+                                searchVM.updateQuery("")
                             }
                         }
                     } label: {
