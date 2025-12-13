@@ -6,11 +6,63 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0CD300222EED0D10000D548A /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0CD300212EED0D10000D548A /* WidgetKit.framework */; };
+		0CD300242EED0D10000D548A /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0CD300232EED0D10000D548A /* SwiftUI.framework */; };
+		0CD300332EED0D12000D548A /* TripPin WidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 0CD3001F2EED0D10000D548A /* TripPin WidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0CD300312EED0D12000D548A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B74832DF2EEBF99800AFA650 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0CD3001E2EED0D10000D548A;
+			remoteInfo = "TripPin WidgetExtension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		0CD300382EED0D12000D548A /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				0CD300332EED0D12000D548A /* TripPin WidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		0CD3001F2EED0D10000D548A /* TripPin WidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "TripPin WidgetExtension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		0CD300212EED0D10000D548A /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		0CD300232EED0D10000D548A /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		0CD3003A2EED0DCC000D548A /* TripPin WidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "TripPin WidgetExtension.entitlements"; sourceTree = "<group>"; };
 		B74832E72EEBF99800AFA650 /* TripPinGroupProject.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TripPinGroupProject.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		0CD300342EED0D12000D548A /* Exceptions for "TripPin Widget" folder in "TripPin WidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 0CD3001E2EED0D10000D548A /* TripPin WidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		0CD300252EED0D10000D548A /* TripPin Widget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				0CD300342EED0D12000D548A /* Exceptions for "TripPin Widget" folder in "TripPin WidgetExtension" target */,
+			);
+			path = "TripPin Widget";
+			sourceTree = "<group>";
+		};
 		B74832E92EEBF99800AFA650 /* TripPinGroupProject */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = TripPinGroupProject;
@@ -19,6 +71,15 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		0CD3001C2EED0D10000D548A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0CD300242EED0D10000D548A /* SwiftUI.framework in Frameworks */,
+				0CD300222EED0D10000D548A /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		B74832E42EEBF99800AFA650 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -29,10 +90,22 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		0CD300202EED0D10000D548A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				0CD300212EED0D10000D548A /* WidgetKit.framework */,
+				0CD300232EED0D10000D548A /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		B74832DE2EEBF99800AFA650 = {
 			isa = PBXGroup;
 			children = (
+				0CD3003A2EED0DCC000D548A /* TripPin WidgetExtension.entitlements */,
 				B74832E92EEBF99800AFA650 /* TripPinGroupProject */,
+				0CD300252EED0D10000D548A /* TripPin Widget */,
+				0CD300202EED0D10000D548A /* Frameworks */,
 				B74832E82EEBF99800AFA650 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +114,7 @@
 			isa = PBXGroup;
 			children = (
 				B74832E72EEBF99800AFA650 /* TripPinGroupProject.app */,
+				0CD3001F2EED0D10000D548A /* TripPin WidgetExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,6 +122,28 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		0CD3001E2EED0D10000D548A /* TripPin WidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0CD300352EED0D12000D548A /* Build configuration list for PBXNativeTarget "TripPin WidgetExtension" */;
+			buildPhases = (
+				0CD3001B2EED0D10000D548A /* Sources */,
+				0CD3001C2EED0D10000D548A /* Frameworks */,
+				0CD3001D2EED0D10000D548A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				0CD300252EED0D10000D548A /* TripPin Widget */,
+			);
+			name = "TripPin WidgetExtension";
+			packageProductDependencies = (
+			);
+			productName = "TripPin WidgetExtension";
+			productReference = 0CD3001F2EED0D10000D548A /* TripPin WidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		B74832E62EEBF99800AFA650 /* TripPinGroupProject */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = B74832F52EEBF99900AFA650 /* Build configuration list for PBXNativeTarget "TripPinGroupProject" */;
@@ -55,10 +151,12 @@
 				B74832E32EEBF99800AFA650 /* Sources */,
 				B74832E42EEBF99800AFA650 /* Frameworks */,
 				B74832E52EEBF99800AFA650 /* Resources */,
+				0CD300382EED0D12000D548A /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				0CD300322EED0D12000D548A /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				B74832E92EEBF99800AFA650 /* TripPinGroupProject */,
@@ -77,9 +175,12 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1620;
+				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 1620;
 				TargetAttributes = {
+					0CD3001E2EED0D10000D548A = {
+						CreatedOnToolsVersion = 26.2;
+					};
 					B74832E62EEBF99800AFA650 = {
 						CreatedOnToolsVersion = 16.2;
 					};
@@ -100,11 +201,19 @@
 			projectRoot = "";
 			targets = (
 				B74832E62EEBF99800AFA650 /* TripPinGroupProject */,
+				0CD3001E2EED0D10000D548A /* TripPin WidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		0CD3001D2EED0D10000D548A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		B74832E52EEBF99800AFA650 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -115,6 +224,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		0CD3001B2EED0D10000D548A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		B74832E32EEBF99800AFA650 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -124,7 +240,79 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		0CD300322EED0D12000D548A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0CD3001E2EED0D10000D548A /* TripPin WidgetExtension */;
+			targetProxy = 0CD300312EED0D12000D548A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		0CD300362EED0D12000D548A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = "TripPin WidgetExtension.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QCNTFL8BJ3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "TripPin Widget/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "TripPin Widget";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.MarkoMat.TripPinGroupProject.TripPin-Widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0CD300372EED0D12000D548A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = "TripPin WidgetExtension.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QCNTFL8BJ3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "TripPin Widget/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "TripPin Widget";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.MarkoMat.TripPinGroupProject.TripPin-Widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		B74832F32EEBF99900AFA650 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -249,6 +437,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TripPinGroupProject/TripPinGroupProject.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"TripPinGroupProject/Preview Content\"";
@@ -278,6 +467,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TripPinGroupProject/TripPinGroupProject.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"TripPinGroupProject/Preview Content\"";
@@ -305,6 +495,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		0CD300352EED0D12000D548A /* Build configuration list for PBXNativeTarget "TripPin WidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0CD300362EED0D12000D548A /* Debug */,
+				0CD300372EED0D12000D548A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		B74832E22EEBF99800AFA650 /* Build configuration list for PBXProject "TripPinGroupProject" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
