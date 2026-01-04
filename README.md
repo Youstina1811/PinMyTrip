@@ -4,6 +4,10 @@
 
 For this project, we would like to build an app that allows users to plan out their trips to new places. This will be done by creating an intuitive **pin system** where users can mark locations on a map. Pins will store important information such as a category (i.e. food, activity, site, etc.), a title, and an optional note. Pins will be stored with **CoreData** so that data is persisted. We will also be making use of WidgetKit and adding a widget that allows users to see how many pins in each category they have.
 
+<img src="https://github.com/user-attachments/assets/4fbb3c62-e6bf-4d13-8034-c9db5d9d7de1" width="200" />
+<img src="https://github.com/user-attachments/assets/ad66e11d-8ef0-4904-b289-b783830a71fb" width="200" />
+<img src="https://github.com/user-attachments/assets/4cbb0954-f367-4d9a-abff-d8c9590b4401" width="200" />
+
 ## Features
 
 - Add pin
