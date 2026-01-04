@@ -26,7 +26,8 @@ These are my contributions:
 
 ### Youstina Botros (991 716 321)
 
-- view pins and directing user to location
+- view pins
+- Directing user to location
 
 ### Mateja Markovic (991 750 378)
 
